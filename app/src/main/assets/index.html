@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurum | حمّل بأعلى جودة</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Reem+Kufi:wght@600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0b08;--bg2:#271f12;--sf:#17130c;--sf2:#120f09;--ink:#f4ecd8;--mut:#ab9f7f;--ln:rgba(227,194,107,.26);--gold:#e3c26b;--gg:linear-gradient(135deg,#f6dc8e,#d4a94a 50%,#b8862b);--ong:#1a1304;--glow:rgba(227,194,107,.16);--ok:#7fd49a;--bad:#ff8f7d;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:radial-gradient(900px 460px at 50% -120px,var(--glow),transparent 70%),var(--bg);color:var(--ink);font:400 16px/1.7 Tajawal,"Segoe UI",Tahoma,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.brand{display:flex;align-items:center;gap:10px;padding:22px 0;font:600 29px/1 "Cormorant Garamond",Georgia,serif;color:var(--gold)}
+h1{font:700 clamp(32px,6vw,52px)/1.3 "Reem Kufi",Tajawal,sans-serif;margin:24px 0 12px}
+.sub{color:var(--mut);font-size:18px;margin:0 0 28px;max-width:56ch}
+.panel{background:linear-gradient(180deg,var(--sf),var(--sf2));border:1px solid var(--ln);border-radius:20px;padding:clamp(18px,4vw,32px);box-shadow:0 30px 80px -40px var(--glow)}
+.fld{display:block;font-weight:700;margin:0 0 8px}
+.row{display:flex;gap:10px}
+input[type=url]{flex:1;min-width:0;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--ln);border-radius:12px;padding:13px 14px;text-align:left}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.btn{background:var(--gg);color:var(--ong);border:0;border-radius:12px;padding:14px 26px;font-weight:700;font-size:17px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.ghost{background:transparent;color:var(--gold);border:1px solid var(--ln);border-radius:12px;padding:12px 18px}
+.msg{min-height:1.7em;margin:6px 0 16px;font-size:14px;color:var(--mut)}
+.msg.bad{color:var(--bad)}.msg.ok{color:var(--ok)}
+.seg{display:inline-flex;border:1px solid var(--ln);border-radius:12px;padding:4px;gap:4px;margin-bottom:16px}
+.seg button{background:transparent;border:0;color:var(--mut);padding:9px 22px;border-radius:9px;font-weight:700}
+.seg button[aria-pressed=true]{background:var(--gg);color:var(--ong)}
+.ladder{display:grid;gap:8px;margin-bottom:18px}
+.q{display:grid;grid-template-columns:104px 1fr 128px;align-items:center;gap:14px;padding:12px 16px;background:var(--bg);border:1px solid var(--ln);border-radius:14px;color:var(--ink);text-align:start;transition:border-color .2s,box-shadow .2s}
+.q:hover{border-color:var(--gold)}
+.q[aria-pressed=true]{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),0 12px 30px -14px var(--glow)}
+.qn{font:700 21px/1.15 "Reem Kufi",Tajawal,sans-serif;display:flex;flex-direction:column}
+.qn small{font:400 12px Tajawal,sans-serif;color:var(--mut)}
+.bar{height:8px;border-radius:99px;background:var(--bg2);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--gg);border-radius:99px;transform-origin:right;animation:grow .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}}
+.qs{font-size:13px;color:var(--mut);text-align:end}
+.chk{display:flex;align-items:center;gap:10px;margin:0 0 20px;color:var(--ink)}
+.chk input{accent-color:var(--gold);width:18px;height:18px}
+.chk.off{opacity:.45}
+.go{width:100%}
+.prog{margin-top:20px;padding:16px;border:1px solid var(--ln);border-radius:14px;background:var(--bg)}
+.track{height:10px;border-radius:99px;background:var(--bg2);overflow:hidden;margin:0 0 10px}
+.track i{display:block;height:100%;width:0;background:var(--gg);border-radius:99px;transition:width .4s}
+#pt{margin:0;font-size:14px}
+.note{font-size:13px;color:var(--mut);margin:14px 0 0}
+footer{margin-top:36px;border-top:1px solid var(--ln);padding:20px 0 34px;color:var(--mut);font-size:13px}
+.tm{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 10px}.tm span{font:700 36px/1 "Reem Kufi",Tajawal,sans-serif;color:var(--gold);font-variant-numeric:tabular-nums}
+.owner{padding:12px 20px;text-align:center;font:700 21px/1.4 "Reem Kufi",Tajawal,sans-serif;color:var(--ong);background:var(--gg)}
+@media (max-width:560px){.q{grid-template-columns:78px 1fr}.qs{grid-column:1/-1;text-align:start}.row{flex-direction:column}}
+@media (prefers-reduced-motion:reduce){.bar i{animation:none}.track i{transition:none}}
+</style></head>
+<body><div class="owner">محمد داود</div><div class="wrap">
+<div class="brand"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dc8e"/><stop offset=".5" stop-color="#d4a94a"/><stop offset="1" stop-color="#9c6f1e"/></linearGradient></defs><path d="M16 2l12 9-12 19L4 11z" fill="url(#lg)"/><path d="M4 11h24M16 2l-5 9 5 19 5-19z" fill="none" stroke="rgba(0,0,0,.35)"/></svg>Aurum</div>
+<h1>ألصق الرابط، اختر الجودة، وحمّل.</h1>
+<p class="sub">من MP3 حتى 8K. يعمل التطبيق وحده على موبايلك، ويُحفظ الملف مباشرة في مجلد التنزيلات.</p>
+<main class="panel">
+ <label class="fld" for="url">رابط الفيديو</label>
+ <div class="row"><input id="url" type="url" placeholder="https://www.youtube.com/watch?v=..." autocomplete="off" spellcheck="false"><button class="ghost" id="paste" type="button">لصق</button></div>
+ <p class="msg" id="msg" role="status"></p>
+ <div class="seg" role="group" aria-label="الصيغة"><button type="button" data-k="video" aria-pressed="true">فيديو MP4</button><button type="button" data-k="audio" aria-pressed="false">صوت MP3</button></div>
+ <div class="ladder" id="ladder"></div>
+ <label class="chk" id="cl"><input type="checkbox" id="compat"><span>توافق التلفزيونات القديمة (H.264، حتى 1080p)</span></label>
+ <button class="btn go" id="go" type="button" disabled>تحميل</button>
+ <div class="prog" id="prog" hidden><div class="track"><i id="pf"></i></div><div class="tm" id="tm" hidden><span id="pc">0%</span><span id="timer" dir="ltr">--:--:--</span></div><p id="pt" role="status"></p><button class="ghost" id="cancel" type="button" hidden>إلغاء التحميل</button></div>
+ <p class="note">إذا لم تتوفر الجودة المختارة في الفيديو، يُحمَّل أعلى جودة متاحة دونها. الفيديوهات الطويلة بجودة عالية كبيرة جدًا، وتحتاج وقتًا ومساحة.</p>
+</main>
+<footer>حمّل المحتوى الذي يحق لك تحميله فقط، والتزم بشروط الموقع المصدر وحقوق النشر.</footer>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+const V=[["4320","8K","4320p",22],["2160","4K","2160p",5.6],["1440","2K","1440p",3],["1080","Full HD","1080p",1.8],["720","HD","720p",0.9],["480","SD","480p",0.45]];
+const A=[["0","أعلى جودة","MP3 متغيّر",0.11],["192K","192 kbps","MP3 ثابت",0.0864],["128K","128 kbps","MP3 ثابت",0.0576]];
+let kind="video",busy=false,ready=false;const sel={video:"2160",audio:"0"};
+const url=$("#url"),msg=$("#msg"),go=$("#go");
+
+function render(){
+ const L=kind==="video"?V:A,mx=Math.max(...L.map(x=>x[3]));
+ $("#ladder").innerHTML=L.map(x=>{
+  const w=Math.max(3,Math.sqrt(x[3]/mx)*100).toFixed(0);
+  const s=x[3]>=1?"≈ "+x[3]+" GB / ساعة":"≈ "+Math.round(x[3]*1000)+" MB / ساعة";
+  return '<button type="button" class="q" data-id="'+x[0]+'" aria-pressed="'+(sel[kind]===x[0])+'"><span class="qn">'+x[1]+'<small>'+x[2]+'</small></span><span class="bar"><i style="width:'+w+'%"></i></span><span class="qs">'+s+'</span></button>';
+ }).join("");
+ check();
+}
+function check(){
+ const v=url.value.trim(),ok=/^https?:\/\/\S+\.\S+$/i.test(v);
+ if(ready&&!busy){msg.className="msg"+(v?(ok?" ok":" bad"):"");msg.textContent=!v?"":ok?"الرابط جاهز.":"الرابط غير صالح. انسخه كاملًا."}
+ const off=kind!=="video"||+sel.video>1080;
+ $("#compat").disabled=off;$("#cl").classList.toggle("off",off);
+ go.disabled=!ok||busy||!ready;
+}
+$("#ladder").addEventListener("click",e=>{
+ const b=e.target.closest(".q");if(!b)return;
+ sel[kind]=b.dataset.id;
+ document.querySelectorAll(".q").forEach(x=>x.setAttribute("aria-pressed",x===b));
+ check();
+});
+document.querySelectorAll(".seg button").forEach(b=>b.addEventListener("click",()=>{
+ kind=b.dataset.k;
+ document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+ render();
+}));
+url.addEventListener("input",check);
+$("#paste").addEventListener("click",async()=>{
+ try{url.value=await navigator.clipboard.readText();check()}catch(e){url.focus();msg.className="msg";msg.textContent="اضغط مطوّلًا داخل الخانة واختر لصق."}
+});
+
+let etaEnd=0,tick=null;
+function hms(x){const h=Math.floor(x/3600),m=Math.floor(x%3600/60),s=x%60;return [h,m,s].map(n=>String(n).padStart(2,"0")).join(":")}
+function startTick(){if(tick)return;tick=setInterval(()=>{$("#timer").textContent=etaEnd?hms(Math.max(0,Math.round((etaEnd-Date.now())/1000))):"--:--:--"},250)}
+function stopTick(){clearInterval(tick);tick=null;etaEnd=0}
+function show(t,pct,bad){
+ $("#tm").hidden=true;
+ $("#prog").hidden=false;
+ $("#pf").style.width=(pct||0)+"%";
+ $("#pt").style.color=bad?"var(--bad)":"var(--ink)";
+ $("#pt").textContent=t;
+}
+function etaText(x){
+ if(!(x>0))return "--";
+ const h=Math.floor(x/3600),m=Math.floor(x%3600/60),s=x%60;
+ return (h?h+":":"")+String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");
+}
+function finish(){busy=false;stopTick();$("#tm").hidden=true;$("#cancel").hidden=true;go.textContent="تحميل";check()}
+function poll(){
+ let s;
+ try{s=JSON.parse(Android.status())}catch(e){show("تعذّر قراءة الحالة.",0,true);return finish()}
+ if(s.state==="done"){show("اكتمل التحميل. حُفظ الملف في مجلد التنزيلات: "+s.name,100);return finish()}
+ if(s.state==="error"){show(s.error||"فشل التحميل.",0,true);return finish()}
+ if(s.state==="idle"){show("تم إلغاء التحميل.",0);return finish()}
+ if(s.state==="merging")show("جارٍ دمج الصورة والصوت وتجهيز الملف...",100);
+ else if(s.state==="saving")show("جارٍ حفظ الملف في مجلد التنزيلات...",100);
+ else{show("جارٍ التحميل...",s.pct);$("#tm").hidden=false;$("#pc").textContent=s.pct.toFixed(1)+"%";etaEnd=s.eta>0?Date.now()+s.eta*1000:0;startTick()}
+ setTimeout(poll,1000);
+}
+go.addEventListener("click",()=>{
+ busy=true;go.disabled=true;go.textContent="جارٍ العمل...";
+ let r;
+ try{r=Android.start(url.value.trim(),kind,sel[kind],$("#compat").checked&&!$("#compat").disabled)}catch(e){r="هذه الصفحة تعمل داخل تطبيق Aurum فقط."}
+ if(r!=="ok"){show(r,0,true);return finish()}
+ $("#cancel").hidden=false;show("جارٍ البدء...",0);poll();
+});
+$("#cancel").addEventListener("click",()=>{try{Android.cancel()}catch(e){}$("#cancel").hidden=true;show("جارٍ الإلغاء...",0)});
+
+function waitEngine(){
+ let s;
+ try{s=JSON.parse(Android.status())}catch(e){msg.className="msg bad";msg.textContent="هذه الصفحة تعمل داخل تطبيق Aurum فقط.";return}
+ if(s.state==="starting"){msg.className="msg";msg.textContent="جارٍ تجهيز محرك التحميل، قد يستغرق دقيقة في أول مرة...";setTimeout(waitEngine,1000);return}
+ if(s.state==="error"){msg.className="msg bad";msg.textContent=s.error;return}
+ ready=true;msg.textContent="";
+ if(["downloading","merging","saving"].includes(s.state)){busy=true;go.textContent="جارٍ العمل...";$("#cancel").hidden=false;poll()}
+ check();
+}
+render();
+waitEngine();
+</script></body></html>
